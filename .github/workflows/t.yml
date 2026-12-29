@@ -1,0 +1,9 @@
+name: T
+on: pull_request
+jobs:
+  go:
+    name: Go Tests
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo '::warning::probe-stderr' >&2
+      - run: exit 1
